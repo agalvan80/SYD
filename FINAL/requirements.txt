@@ -1,0 +1,9 @@
+Flask>=3.1,<4
+streamlit>=1.55,<2
+gunicorn>=23,<30
+requests>=2.32,<3
+nltk>=3.9.2,<4
+scikit-learn==1.8.0
+joblib>=1.4,<2
+Pillow>=12,<14
+

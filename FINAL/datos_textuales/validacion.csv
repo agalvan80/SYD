@@ -1,0 +1,63 @@
+﻿id,texto,intencion,grupo,origen
+validacion_0001,"Hola, quisiera que una persona me orientara directamente",asesor,asesor_val_familia_01,nueva_version
+validacion_0002,Me atiende un bot o puedo solicitar a un agente,asesor,asesor_val_familia_01,nueva_version
+validacion_0003,Alguien del equipo podría devolverme una llamada,asesor,asesor_val_familia_02,nueva_version
+validacion_0004,Con qué área contacto para hablar con un ejecutivo comercial,asesor,asesor_val_familia_02,nueva_version
+validacion_0005,Tengo un número de caso y necesito que un asesor lo revise,asesor,asesor_val_familia_03,nueva_version
+validacion_0006,Puedes indicarme dónde solicitar seguimiento humano,asesor,asesor_val_familia_03,nueva_version
+validacion_0007,"Si el monitor deja de funcionar, ¿qué cubre su garantía?",garantia,garantia_val_familia_01,nueva_version
+validacion_0008,Todavía estoy dentro del plazo para solicitar un cambio por falla,garantia,garantia_val_familia_01,nueva_version
+validacion_0009,La caja llegó golpeada y necesito reclamar un artículo dañado,garantia,garantia_val_familia_02,nueva_version
+validacion_0010,¿Qué comprobante debo presentar al devolver el equipo?,garantia,garantia_val_familia_02,nueva_version
+validacion_0011,Quisiera entender qué daños quedan fuera de la cobertura,garantia,garantia_val_familia_03,nueva_version
+validacion_0012,¿Me orientas con la reparación por un defecto de fábrica?,garantia,garantia_val_familia_03,nueva_version
+validacion_0013,"Antes de decidir, quisiera saber si ese monitor sigue en inventario",disponibilidad,disponibilidad_val_familia_01,nueva_version
+validacion_0014,¿Cuentan con varias unidades de la misma referencia?,disponibilidad,disponibilidad_val_familia_01,nueva_version
+validacion_0015,"Busco la versión blanca, ¿la tienen disponible?",disponibilidad,disponibilidad_val_familia_02,nueva_version
+validacion_0016,¿Ya llegó la reposición del teclado que estaba agotado?,disponibilidad,disponibilidad_val_familia_02,nueva_version
+validacion_0017,¿Se puede comprobar el stock actual de esta pieza?,disponibilidad,disponibilidad_val_familia_03,nueva_version
+validacion_0018,"Necesitaría veinte equipos, ¿hay suficientes existencias?",disponibilidad,disponibilidad_val_familia_03,nueva_version
+validacion_0019,"Buenas, ¿qué valor tiene el monitor que anuncian?",precio,precio_val_familia_01,nueva_version
+validacion_0020,Quisiera recibir un presupuesto por escrito para ese equipo,precio,precio_val_familia_01,nueva_version
+validacion_0021,¿La cifra publicada ya contempla el IVA?,precio,precio_val_familia_02,nueva_version
+validacion_0022,¿Cuánto me cobrarían en total por tres teclados?,precio,precio_val_familia_02,nueva_version
+validacion_0023,¿Pueden detallar los cargos que se agregan a la tarifa?,precio,precio_val_familia_03,nueva_version
+validacion_0024,¿El precio baja si pido una cantidad mayor?,precio,precio_val_familia_03,nueva_version
+validacion_0025,"Ya elegí el equipo, ¿cómo finalizo la compra?",contratacion,contratacion_val_familia_01,nueva_version
+validacion_0026,¿Qué información requieren para dar de alta el contrato?,contratacion,contratacion_val_familia_01,nueva_version
+validacion_0027,¿Se admite una transferencia bancaria como forma de pago?,contratacion,contratacion_val_familia_02,nueva_version
+validacion_0028,Quiero tramitar el pedido a nombre de mi negocio,contratacion,contratacion_val_familia_02,nueva_version
+validacion_0029,¿Tengo que firmar algún documento para solicitar el servicio?,contratacion,contratacion_val_familia_03,nueva_version
+validacion_0030,¿Dónde consulto las condiciones antes de confirmar la orden?,contratacion,contratacion_val_familia_03,nueva_version
+validacion_0031,"Trabajo muchas horas, ¿cuál de los teclados me convendría elegir?",seleccion,seleccion_val_familia_01,nueva_version
+validacion_0032,Estoy entre dos monitores y necesito una comparación,seleccion,seleccion_val_familia_01,nueva_version
+validacion_0033,¿Qué opción recomendarías a alguien que empieza a estudiar?,seleccion,seleccion_val_familia_02,nueva_version
+validacion_0034,¿Cómo escojo un mouse adecuado para juegos?,seleccion,seleccion_val_familia_02,nueva_version
+validacion_0035,"Mi presupuesto es pequeño, ¿qué alternativa debería considerar?",seleccion,seleccion_val_familia_03,nueva_version
+validacion_0036,Necesito decidir qué prestaciones priorizar para mi trabajo,seleccion,seleccion_val_familia_03,nueva_version
+validacion_0037,¿Podrías describirme los artículos que comercializan?,caracteristicas,caracteristicas_val_familia_01,nueva_version
+validacion_0038,Busco la ficha con las medidas de esa pantalla,caracteristicas,caracteristicas_val_familia_01,nueva_version
+validacion_0039,¿Qué tipo de conexión utiliza este periférico?,caracteristicas,caracteristicas_val_familia_02,nueva_version
+validacion_0040,¿El paquete contiene los accesorios necesarios?,caracteristicas,caracteristicas_val_familia_02,nueva_version
+validacion_0041,¿Cuáles son las funciones principales de ese modelo?,caracteristicas,caracteristicas_val_familia_03,nueva_version
+validacion_0042,¿Qué requisitos debe cumplir mi equipo para usarlo?,caracteristicas,caracteristicas_val_familia_03,nueva_version
+validacion_0043,¿Desde qué hora puedo recibir atención comercial?,horario,horario_val_familia_01,nueva_version
+validacion_0044,¿Atienden también el sábado por la tarde?,horario,horario_val_familia_01,nueva_version
+validacion_0045,¿Hay algún día de la semana en que permanezcan cerrados?,horario,horario_val_familia_02,nueva_version
+validacion_0046,¿El equipo responde durante la noche?,horario,horario_val_familia_02,nueva_version
+validacion_0047,¿Mantienen el mismo horario en fechas festivas?,horario,horario_val_familia_03,nueva_version
+validacion_0048,¿Cuál es la última hora para llamar hoy?,horario,horario_val_familia_03,nueva_version
+validacion_0049,"Acabo de entrar, ¿cómo se utiliza este asistente?",ayuda,ayuda_val_familia_01,nueva_version
+validacion_0050,¿Puedes enumerar los asuntos sobre los que respondes?,ayuda,ayuda_val_familia_01,nueva_version
+validacion_0051,¿Dónde veo las opciones para empezar una consulta?,ayuda,ayuda_val_familia_02,nueva_version
+validacion_0052,"No conozco el funcionamiento del chat, explícame",ayuda,ayuda_val_familia_02,nueva_version
+validacion_0053,¿Existe alguna guía de comandos disponibles?,ayuda,ayuda_val_familia_03,nueva_version
+validacion_0054,¿Qué puedo pedirte en esta conversación?,ayuda,ayuda_val_familia_03,nueva_version
+validacion_0055,Qué tiempo hará mañana,desconocido,fuera_dominio_validacion_1,nueva_version
+validacion_0056,Cuéntame un chiste de piratas,desconocido,fuera_dominio_validacion_2,nueva_version
+validacion_0057,Resuelve una ecuación cuadrática,desconocido,fuera_dominio_validacion_3,nueva_version
+validacion_0058,Dame una receta de sopa,desconocido,fuera_dominio_validacion_4,nueva_version
+validacion_0059,Quién ganó el partido de fútbol,desconocido,fuera_dominio_validacion_5,nueva_version
+validacion_0060,Traduce una canción al japonés,desconocido,fuera_dominio_validacion_6,nueva_version
+validacion_0061,Necesito consejos para cuidar una planta,desconocido,fuera_dominio_validacion_7,nueva_version
+validacion_0062,Cuál es la capital de Noruega,desconocido,fuera_dominio_validacion_8,nueva_version

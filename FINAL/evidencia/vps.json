@@ -1,0 +1,295 @@
+{
+  "via": "http://127.0.0.1:8512",
+  "python": "3.14.4",
+  "chatbot": {
+    "n": 62,
+    "aciertos": 48,
+    "clases": [
+      "asesor",
+      "ayuda",
+      "caracteristicas",
+      "contratacion",
+      "desconocido",
+      "disponibilidad",
+      "garantia",
+      "horario",
+      "precio",
+      "seleccion"
+    ],
+    "matriz": [
+      [
+        4,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        4,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        5,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        6,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        1,
+        0,
+        3,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1,
+        4,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        5,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        6,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        6,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        5
+      ]
+    ],
+    "reporte": {
+      "asesor": {
+        "precision": 0.8,
+        "recall": 0.6666666666666666,
+        "f1-score": 0.7272727272727273,
+        "support": 6.0
+      },
+      "ayuda": {
+        "precision": 0.8,
+        "recall": 0.6666666666666666,
+        "f1-score": 0.7272727272727273,
+        "support": 6.0
+      },
+      "caracteristicas": {
+        "precision": 0.7142857142857143,
+        "recall": 0.8333333333333334,
+        "f1-score": 0.7692307692307693,
+        "support": 6.0
+      },
+      "contratacion": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 6.0
+      },
+      "desconocido": {
+        "precision": 0.3,
+        "recall": 0.375,
+        "f1-score": 0.3333333333333333,
+        "support": 8.0
+      },
+      "disponibilidad": {
+        "precision": 0.8,
+        "recall": 0.6666666666666666,
+        "f1-score": 0.7272727272727273,
+        "support": 6.0
+      },
+      "garantia": {
+        "precision": 1.0,
+        "recall": 0.8333333333333334,
+        "f1-score": 0.9090909090909091,
+        "support": 6.0
+      },
+      "horario": {
+        "precision": 0.8571428571428571,
+        "recall": 1.0,
+        "f1-score": 0.9230769230769231,
+        "support": 6.0
+      },
+      "precio": {
+        "precision": 0.8571428571428571,
+        "recall": 1.0,
+        "f1-score": 0.9230769230769231,
+        "support": 6.0
+      },
+      "seleccion": {
+        "precision": 1.0,
+        "recall": 0.8333333333333334,
+        "f1-score": 0.9090909090909091,
+        "support": 6.0
+      },
+      "accuracy": 0.7741935483870968,
+      "macro avg": {
+        "precision": 0.812857142857143,
+        "recall": 0.7875,
+        "f1-score": 0.7948717948717949,
+        "support": 62.0
+      },
+      "weighted avg": {
+        "precision": 0.7963133640552995,
+        "recall": 0.7741935483870968,
+        "f1-score": 0.7799834574028123,
+        "support": 62.0
+      }
+    },
+    "mediana_ms": 6.65,
+    "max_ms": 9.85
+  },
+  "aceptadas": 52,
+  "aceptadas_correctas": 45,
+  "vision": {
+    "n": 45,
+    "aciertos": 41,
+    "clases": [
+      "monitor",
+      "mouse",
+      "teclado"
+    ],
+    "matriz": [
+      [
+        14,
+        0,
+        1
+      ],
+      [
+        0,
+        15,
+        0
+      ],
+      [
+        2,
+        1,
+        12
+      ]
+    ],
+    "reporte": {
+      "monitor": {
+        "precision": 0.875,
+        "recall": 0.9333333333333333,
+        "f1-score": 0.9032258064516129,
+        "support": 15.0
+      },
+      "mouse": {
+        "precision": 0.9375,
+        "recall": 1.0,
+        "f1-score": 0.967741935483871,
+        "support": 15.0
+      },
+      "teclado": {
+        "precision": 0.9230769230769231,
+        "recall": 0.8,
+        "f1-score": 0.8571428571428571,
+        "support": 15.0
+      },
+      "accuracy": 0.9111111111111111,
+      "macro avg": {
+        "precision": 0.9118589743589745,
+        "recall": 0.9111111111111111,
+        "f1-score": 0.9093701996927804,
+        "support": 45.0
+      },
+      "weighted avg": {
+        "precision": 0.9118589743589743,
+        "recall": 0.9111111111111111,
+        "f1-score": 0.9093701996927802,
+        "support": 45.0
+      }
+    },
+    "mediana_ms": 268.25,
+    "max_ms": 375.23
+  },
+  "funcionales": {
+    "saludo": true,
+    "foto_y_garantia": true,
+    "recordar": true,
+    "otra_sesion": true,
+    "cerrar": true,
+    "desconocida": true,
+    "vacia": true,
+    "archivo_corrupto": true,
+    "texto_largo": true,
+    "salud": true,
+    "tamano_413": true
+  }
+}

@@ -1,0 +1,63 @@
+﻿id,texto,intencion,grupo,origen
+prueba_0001,"Buenas, deseo comunicarme directamente con alguien de ventas",asesor,asesor_test_familia_01,nueva_version
+prueba_0002,¿Existe una opción para pasar esta conversación a una persona?,asesor,asesor_test_familia_01,nueva_version
+prueba_0003,¿Dónde encuentro el formulario para contactar al equipo?,asesor,asesor_test_familia_02,nueva_version
+prueba_0004,Necesito enviar una consulta a un representante por correo,asesor,asesor_test_familia_02,nueva_version
+prueba_0005,Un agente debería revisar el estado de mi solicitud,asesor,asesor_test_familia_03,nueva_version
+prueba_0006,¿Quién puede atender mi caso de forma personal?,asesor,asesor_test_familia_03,nueva_version
+prueba_0007,"Compré un teclado y una tecla no responde, ¿cómo reclamo?",garantia,garantia_test_familia_01,nueva_version
+prueba_0008,Necesito conocer el límite de días para regresar un artículo,garantia,garantia_test_familia_01,nueva_version
+prueba_0009,¿La protección del producto abarca desperfectos de fabricación?,garantia,garantia_test_familia_02,nueva_version
+prueba_0010,¿A quién corresponde resolver una falla durante la garantía?,garantia,garantia_test_familia_02,nueva_version
+prueba_0011,Quiero iniciar el trámite de reembolso de una devolución,garantia,garantia_test_familia_03,nueva_version
+prueba_0012,¿Se permite reemplazar un mouse que recibí averiado?,garantia,garantia_test_familia_03,nueva_version
+prueba_0013,¿Aún se consigue ese modelo o se terminó?,disponibilidad,disponibilidad_test_familia_01,nueva_version
+prueba_0014,¿Tienen para entrega el monitor que aparece en el catálogo?,disponibilidad,disponibilidad_test_familia_01,nueva_version
+prueba_0015,¿Podrían confirmar si queda alguna unidad en almacén?,disponibilidad,disponibilidad_test_familia_02,nueva_version
+prueba_0016,Estoy buscando la variante azul y quiero saber si hay stock,disponibilidad,disponibilidad_test_familia_02,nueva_version
+prueba_0017,¿La referencia agotada volvió a estar disponible?,disponibilidad,disponibilidad_test_familia_03,nueva_version
+prueba_0018,¿Hay inventario para surtir varias piezas iguales?,disponibilidad,disponibilidad_test_familia_03,nueva_version
+prueba_0019,Necesito conocer el importe de este artículo antes de decidir,precio,precio_test_familia_01,nueva_version
+prueba_0020,¿Podrían cotizarme cinco unidades del modelo seleccionado?,precio,precio_test_familia_01,nueva_version
+prueba_0021,¿La cantidad que muestran es el costo final?,precio,precio_test_familia_02,nueva_version
+prueba_0022,¿Qué descuento aplican en una compra por volumen?,precio,precio_test_familia_02,nueva_version
+prueba_0023,Busco el listado actualizado de tarifas,precio,precio_test_familia_03,nueva_version
+prueba_0024,¿Cuál sería el total de un monitor con todos los impuestos?,precio,precio_test_familia_03,nueva_version
+prueba_0025,¿Cómo puedo completar el proceso de adquisición?,contratacion,contratacion_test_familia_01,nueva_version
+prueba_0026,¿Qué medios de pago están permitidos para el pedido?,contratacion,contratacion_test_familia_01,nueva_version
+prueba_0027,¿Cuál es el trámite para contratar a nombre de una compañía?,contratacion,contratacion_test_familia_02,nueva_version
+prueba_0028,Necesito los requisitos para formalizar la solicitud del servicio,contratacion,contratacion_test_familia_02,nueva_version
+prueba_0029,¿Puedo liquidar la compra usando una tarjeta bancaria?,contratacion,contratacion_test_familia_03,nueva_version
+prueba_0030,¿En qué momento se aceptan los términos del contrato?,contratacion,contratacion_test_familia_03,nueva_version
+prueba_0031,¿Me orientas para escoger entre los modelos disponibles?,seleccion,seleccion_test_familia_01,nueva_version
+prueba_0032,Busco una recomendación de equipo para uso doméstico,seleccion,seleccion_test_familia_01,nueva_version
+prueba_0033,¿Cuál me aconsejas si la comodidad es lo más importante?,seleccion,seleccion_test_familia_02,nueva_version
+prueba_0034,¿Qué ventajas compararía antes de elegir una pantalla?,seleccion,seleccion_test_familia_02,nueva_version
+prueba_0035,Quisiera seleccionar una alternativa apropiada para clases,seleccion,seleccion_test_familia_03,nueva_version
+prueba_0036,No logro decidirme entre un mouse con cable y otro inalámbrico,seleccion,seleccion_test_familia_03,nueva_version
+prueba_0037,"Buenas, ¿puedo consultar la gama de productos que ofrecen?",caracteristicas,caracteristicas_test_familia_01,nueva_version
+prueba_0038,¿Cuál es el detalle de las especificaciones de esta referencia?,caracteristicas,caracteristicas_test_familia_01,nueva_version
+prueba_0039,Me interesa saber si este monitor tiene entrada HDMI,caracteristicas,caracteristicas_test_familia_02,nueva_version
+prueba_0040,¿El teclado se conecta por cable o por bluetooth?,caracteristicas,caracteristicas_test_familia_02,nueva_version
+prueba_0041,¿Qué accesorios vienen incluidos con el dispositivo?,caracteristicas,caracteristicas_test_familia_03,nueva_version
+prueba_0042,¿Dónde se describe el alcance y las funciones del servicio?,caracteristicas,caracteristicas_test_familia_03,nueva_version
+prueba_0043,¿A partir de qué hora están abiertos mañana?,horario,horario_test_familia_01,nueva_version
+prueba_0044,¿Qué horario manejan los fines de semana?,horario,horario_test_familia_01,nueva_version
+prueba_0045,¿Puedo hacer una consulta al equipo un domingo?,horario,horario_test_familia_02,nueva_version
+prueba_0046,¿Durante vacaciones cambia la jornada de atención?,horario,horario_test_familia_02,nueva_version
+prueba_0047,¿A qué hora dejan de responder las llamadas?,horario,horario_test_familia_03,nueva_version
+prueba_0048,¿Tienen una pausa de atención durante la comida?,horario,horario_test_familia_03,nueva_version
+prueba_0049,Soy nuevo aquí y necesito indicaciones para usar el bot,ayuda,ayuda_test_familia_01,nueva_version
+prueba_0050,¿Me presentas el menú con tus posibilidades?,ayuda,ayuda_test_familia_01,nueva_version
+prueba_0051,Quisiera saber qué consultas admite este sistema,ayuda,ayuda_test_familia_02,nueva_version
+prueba_0052,¿Cómo empiezo a buscar información con el asistente?,ayuda,ayuda_test_familia_02,nueva_version
+prueba_0053,¿Puedes explicar qué funciones tiene esta conversación?,ayuda,ayuda_test_familia_03,nueva_version
+prueba_0054,Necesito conocer las instrucciones básicas para interactuar,ayuda,ayuda_test_familia_03,nueva_version
+prueba_0055,Escribe un poema sobre el océano,desconocido,fuera_dominio_prueba_1,nueva_version
+prueba_0056,Cómo preparo un pastel de chocolate,desconocido,fuera_dominio_prueba_2,nueva_version
+prueba_0057,Cuántos kilómetros hay de la Tierra a Marte,desconocido,fuera_dominio_prueba_3,nueva_version
+prueba_0058,Qué película me sugieres ver,desconocido,fuera_dominio_prueba_4,nueva_version
+prueba_0059,Explícame las reglas del ajedrez,desconocido,fuera_dominio_prueba_5,nueva_version
+prueba_0060,Cómo se dice buenos días en italiano,desconocido,fuera_dominio_prueba_6,nueva_version
+prueba_0061,Quiero resolver una integral de cálculo,desconocido,fuera_dominio_prueba_7,nueva_version
+prueba_0062,Cuéntame la historia del imperio romano,desconocido,fuera_dominio_prueba_8,nueva_version

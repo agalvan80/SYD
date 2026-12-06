@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+.env*
+*.pem
+*.key
+.streamlit/secrets.toml
+FINAL/evidencia/revision_*/
+FINAL/evidencia/informe_historico/
+FINAL/evidencia/versiones-vps.txt
+FINAL/modelos/cache_torch/

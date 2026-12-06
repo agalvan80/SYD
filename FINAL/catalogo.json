@@ -1,0 +1,29 @@
+[
+  {
+    "id": "monitor-27-qhd",
+    "clase": "monitor",
+    "nombre": "Monitor 27″",
+    "resumen": "QHD · IPS",
+    "detalle": "Pantalla de 27 pulgadas con panel IPS y resolución QHD (2560 × 1440).",
+    "precio_mxn": 4990,
+    "imagen": "monitor.webp"
+  },
+  {
+    "id": "mouse-inalambrico",
+    "clase": "mouse",
+    "nombre": "Mouse Alámbrico",
+    "resumen": "Conexión por cable",
+    "detalle": "Mouse alámbrico con iluminación RGB.",
+    "precio_mxn": 690,
+    "imagen": "mouse.webp"
+  },
+  {
+    "id": "teclado-compacto",
+    "clase": "teclado",
+    "nombre": "Teclado compacto",
+    "resumen": "Mecánico · USB-C",
+    "detalle": "Teclado mecánico de formato compacto con conexión por cable USB-C.",
+    "precio_mxn": 1490,
+    "imagen": "teclado.webp"
+  }
+]

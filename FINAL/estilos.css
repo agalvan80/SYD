@@ -1,0 +1,34 @@
+:root { --syd-ink:#22221e; --syd-paper:#faf9f5; --syd-line:#d6d2c9; --syd-accent:#a84930; }
+.stApp {background:var(--syd-paper); color:var(--syd-ink); font-family:"Segoe UI",Arial,sans-serif;}
+.stApp [data-testid="stHeader"] {background:transparent; height:2rem;}
+.stApp .block-container {max-width:1480px;padding:2.2rem clamp(1rem,3vw,3rem) 3rem;}
+.st-key-navegacion {border-bottom:1px solid var(--syd-ink);padding-bottom:.55rem;}
+.syd-logo {font-size:clamp(2.1rem,3vw,3.4rem);line-height:1;font-weight:850;letter-spacing:-.09em;}
+.syd-portada {display:grid;grid-template-columns:43% 57%;background:#e7e0d4;overflow:hidden;align-items:stretch;}
+.syd-portada>div {padding:clamp(1.4rem,4vw,4rem);align-self:center;}
+.syd-portada h1 {font-size:clamp(2rem,4.2vw,4.6rem);line-height:1;letter-spacing:-.065em;font-weight:690;color:#23221c;margin:0 0 1.3rem;padding:0;}
+.syd-portada img {width:100%;height:clamp(230px,24vw,340px);object-fit:cover;}
+.syd-portada a,.syd-portada a:visited {display:inline-block;background:#23221c;color:white!important;text-decoration:none;padding:.6rem 1.25rem;}
+.syd-section {font-size:clamp(1.9rem,3.3vw,3.5rem);font-weight:650;letter-spacing:-.06em;line-height:1.12;margin:0 0 .6rem;}
+.syd-card img {width:100%;aspect-ratio:1.52;object-fit:cover;display:block;}
+.syd-card h3 {font-size:clamp(1.1rem,1.6vw,1.7rem);letter-spacing:-.035em;line-height:1.15;padding:.7rem 0 .25rem;margin:0;}
+.syd-card p {margin:0;color:#5b554e;}
+.syd-card strong {display:block;border-top:1px solid var(--syd-line);margin-top:.7rem;padding-top:.55rem;font-size:1.12rem;}
+.st-key-asistente {background:#f0ebe2;padding:1rem;border-top:3px solid var(--syd-accent);}
+.syd-titulo {font-size:1.75rem;font-weight:700;letter-spacing:-.055em;line-height:1.15;}
+.syd-sub {color:#5b514a;font-size:.9rem;}
+.syd-seleccion {background:#fbf9f3;display:flex;gap:.75rem;align-items:center;padding:.5rem;font-size:.95rem;}
+.syd-seleccion img {width:56px;height:42px;object-fit:cover;}
+.st-key-asistente [data-testid="stForm"] {border:0;padding:0;}
+.st-key-asistente [data-testid="stChatMessage"] {padding:.45rem 0;background:transparent;}
+.stButton button,.stFormSubmitButton button {border-radius:3px;}
+.stFormSubmitButton button {background:var(--syd-accent);color:white;}
+.syd-portada a:focus-visible {outline:3px solid var(--syd-accent);outline-offset:3px;}
+@media(max-width:750px){
+ .stApp .block-container {padding-top:2.5rem;}
+ .syd-portada {grid-template-columns:1fr;}
+ .syd-portada img {height:190px;}
+ .syd-portada>div {padding:1.4rem;}
+ .syd-card img {max-height:260px;object-fit:contain;background:#e5e0d6;}
+}
+
